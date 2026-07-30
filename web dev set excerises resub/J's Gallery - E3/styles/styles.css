@@ -1,0 +1,93 @@
+/* ================ Layout of the website ====================== */
+body {
+    display: flex; 
+    justify-content: center;
+    margin: 0;
+    background-color: #f0f0f0;
+}
+
+/* Main wrapper */
+.layout-wrapper {
+    background-color: #dddddd;
+    width: 650px;
+    min-height: 100vh;
+}
+
+/* Clearfix for floated hero image */
+main::after {
+    content: "";
+    display: table;
+    clear: both;
+}
+
+/* ================== Header styling ==================== */
+.title-heading {
+    text-align: center; 
+    font-size: 60px;
+    margin-bottom: 0;
+    margin-top: 20px;
+    font-family: serif;
+}
+
+.nav-menu {
+    display: flex;
+    justify-content: center;
+    gap: 60px;
+    margin-top: 10px;
+    margin-bottom: 20px;
+}
+
+/* =================== text and hero images ========================== */
+p {
+    margin: 0 15px;
+    font-size: 14px;
+    line-height: 1.4;
+    text-align: justify;
+    margin-bottom: 0;
+}
+
+/* Floated cow image*/
+.hero-photo {
+    float: right; 
+    width: 280px;
+    height: 305px;
+    margin-right: 15px;
+    margin-left: 10px;
+    margin-bottom: 2px;
+    box-shadow: 0px 0.3px 0.9px 0.7px rgba(0, 0, 0, 0.2); 
+    border: 1px solid #999;
+    object-fit: cover;
+}
+
+/* ===================== Gallery Organization ========================== */
+.media-section {
+    margin-top: 20px;
+}
+
+/* Row containers */
+.media-row-one,
+.media-row-two,
+.media-row-three {
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+}
+
+/* Universal media item styling */
+.media-row-one img, .media-row-one video,
+.media-row-two img, .media-row-three img {
+    height: 180px;
+    display: block;
+    object-fit: cover;
+    margin: 0;
+}
+
+/* ================ Flex widths ====================== */
+.media-video { flex: 1.2; }
+.media-street { flex: 1; }
+
+.media-camera { flex: 1; }
+.media-snow { flex: 1.8; }
+
+.media-green { flex: 1.8; }
+.media-car { flex: 1; }

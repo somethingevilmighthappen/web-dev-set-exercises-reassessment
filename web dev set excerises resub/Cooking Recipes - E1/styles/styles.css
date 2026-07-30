@@ -1,0 +1,42 @@
+/* Main layout container */
+.container {
+    max-width: 650px;      /* Keeps content readable on large screens */
+    margin: 10px auto;     /* Centers the layout horizontally */
+}
+
+/* ================ Section Backgrounds ============== */
+
+.header,
+.Middle,
+.footer {
+    background-color: #dcdcdc;   /* Light grey background for contrast */
+}
+
+/* ==================== Spacing and Typography ========================= */
+
+/* Header spacing */
+.header {
+    padding: 10px 15px;
+}
+
+/* Middle section spacing */
+.Middle {
+    padding: 20px 15px;
+}
+
+/* Footer spacing */
+.footer {
+    padding: 25px 15px;
+}
+
+/* Paragraph spacing and readability */
+p {
+    line-height: 1.4;        /* Improves text readability */
+    margin-bottom: 10px;     /* Adds spacing between paragraphs */
+}
+
+/* ==================== Spacing between navigation menus for clarity ===================== */
+
+nav a {
+    margin-right: 15px;      /* Separates nav links horizontally */
+}
